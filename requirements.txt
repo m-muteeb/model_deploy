@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gdown
+joblib
+numpy
+scikit-learn
